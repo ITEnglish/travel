@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="������ ������ ����, Ʈ��������Ʈ ���࿹�����Ʈ">
-  <title>Ʈ��������Ʈ | ���࿹�����Ʈ</title>
+  <meta name="description" content="설레는 여행의 시작, 트래블메이트 여행예약사이트">
+  <title>트래블메이트 | 여행예약사이트</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,19 +14,19 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Ʈ��������Ʈ Ȩ">
-        <span class="brand-mark">?</span><span>Ʈ����<span class="brand-accent">����Ʈ</span></span>
+      <a class="brand" href="index.html" aria-label="트래블메이트 홈">
+        <span class="brand-mark">✈</span><span>트래블<span class="brand-accent">메이트</span></span>
       </a>
-      <nav class="main-nav" aria-label="�� �޴�">
-        <a class="active" href="index.html">Ȩ</a>
-        <a href="html/trips.html">�����ǰ</a>
-        <a href="#benefits">����ȳ�</a>
-        <a href="#notice">��������</a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a class="active" href="index.html">홈</a>
+        <a href="html/trips.html">여행상품</a>
+        <a href="#benefits">여행안내</a>
+        <a href="#notice">공지사항</a>
       </nav>
       <div class="header-actions">
-        <a class="reservation-link" href="html/reservation-search.html"><span>?</span> ������ȸ</a>
-        <a class="login-button" href="html/login.html">�α���</a>
-        <button class="menu-toggle" aria-label="�޴� ����" aria-expanded="false">?</button>
+        <a class="reservation-link" href="html/reservation-search.html"><span>⌕</span> 예약조회</a>
+        <a class="login-button" href="html/login.html">로그인</a>
+        <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
@@ -36,29 +36,29 @@
       <div class="hero-overlay"></div>
       <div class="container hero-content">
         <p class="eyebrow">YOUR NEXT JOURNEY</p>
-        <h1>�ϻ󿡼� ��� ����<br><strong>���ο� ���� ������ ����</strong></h1>
-        <p class="hero-copy">�Ĳ��ϰ� �غ��� �����ǰ����<br class="mobile-only"> �� �����ϰ� Ư���� �ð��� ����������.</p>
-        <a class="hero-button" href="html/trips.html">�����ǰ �ѷ����� <span>��</span></a>
+        <h1>일상에서 잠시 떠나<br><strong>새로운 나를 만나는 여행</strong></h1>
+        <p class="hero-copy">꼼꼼하게 준비한 여행상품으로<br class="mobile-only"> 더 편안하고 특별한 시간을 만나보세요.</p>
+        <a class="hero-button" href="html/trips.html">여행상품 둘러보기 <span>→</span></a>
       </div>
-      <div class="scroll-hint">SCROLL <span>��</span></div>
+      <div class="scroll-hint">SCROLL <span>↓</span></div>
     </section>
 
-    <section class="search-panel-wrap" aria-label="�����ǰ �˻�">
+    <section class="search-panel-wrap" aria-label="여행상품 검색">
       <div class="container">
         <form class="search-panel" id="trip-search-form">
           <div class="search-field destination-field">
-            <label for="destination">���� ��������?</label>
-            <div class="field-input"><span class="field-icon">?</span><select id="destination" name="destination"><option value="">�������� �����ϼ���</option><option>���ֵ�</option><option>����������</option><option>�λ�</option><option>����</option><option>�ؿܿ���</option></select></div>
+            <label for="destination">어디로 떠나세요?</label>
+            <div class="field-input"><span class="field-icon">⌖</span><select id="destination" name="destination"><option value="">여행지를 선택하세요</option><option>제주도</option><option>강릉·속초</option><option>부산</option><option>서울</option><option>해외여행</option></select></div>
           </div>
           <div class="search-field date-field">
-            <label for="travel-date">���� ������</label>
-            <div class="field-input"><span class="field-icon">��</span><input id="travel-date" type="date" name="date"></div>
+            <label for="travel-date">여행 시작일</label>
+            <div class="field-input"><span class="field-icon">▣</span><input id="travel-date" type="date" name="date"></div>
           </div>
           <div class="search-field people-field">
-            <label for="traveler-count">���� �ο�</label>
-            <div class="field-input"><span class="field-icon">?</span><select id="traveler-count" name="people"><option>1��</option><option>2��</option><option>3��</option><option>4�� �̻�</option></select></div>
+            <label for="traveler-count">여행 인원</label>
+            <div class="field-input"><span class="field-icon">♙</span><select id="traveler-count" name="people"><option>1명</option><option>2명</option><option>3명</option><option>4명 이상</option></select></div>
           </div>
-          <button class="search-button" type="submit">���� �˻� <span>��</span></button>
+          <button class="search-button" type="submit">여행 검색 <span>→</span></button>
         </form>
         <p class="search-message" id="search-message" role="status"></p>
       </div>
@@ -66,26 +66,26 @@
 
     <section class="section destinations-section" id="destinations">
       <div class="container">
-        <div class="section-heading"><div><p class="eyebrow dark">CURATED FOR YOU</p><h2>���� ������ ���� ����</h2></div><a class="more-link" href="html/trips.html">��ü ��ǰ ���� <span>��</span></a></div>
+        <div class="section-heading"><div><p class="eyebrow dark">CURATED FOR YOU</p><h2>지금 떠나기 좋은 여행</h2></div><a class="more-link" href="html/trips.html">전체 상품 보기 <span>→</span></a></div>
         <div class="trip-grid">
-          <a class="trip-card trip-card-large" href="html/trips.html?destination=���ֵ�"><div class="trip-image image-jeju"></div><div class="trip-card-content"><span class="trip-tag">���� �α�</span><h3>Ǫ�� �ٴٿ�<br>������ �Ϸ�</h3><p>���ֵ� �� 3�� 4��</p><strong>\399,000 <small>����</small></strong></div></a>
-          <a class="trip-card" href="html/trips.html?destination=����"><div class="trip-image image-gangneung"></div><div class="trip-card-content"><span class="trip-tag">�ָ� ��õ</span><h3>�ĵ� �Ҹ��� �ӹ���<br>���� �ٴ� ����</h3><p>���������� �� 2�� 3��</p><strong>\249,000 <small>����</small></strong></div></a>
-          <a class="trip-card" href="html/trips.html?destination=�λ�"><div class="trip-image image-busan"></div><div class="trip-card-content"><span class="trip-tag">���� ����</span><h3>������ ������<br>�λ��� ��</h3><p>�λ� �� 2�� 3��</p><strong>\289,000 <small>����</small></strong></div></a>
+          <a class="trip-card trip-card-large" href="html/trips.html?destination=제주도"><div class="trip-image image-jeju"></div><div class="trip-card-content"><span class="trip-tag">국내 인기</span><h3>푸른 바다와<br>제주의 하루</h3><p>제주도 · 3박 4일</p><strong>₩399,000 <small>부터</small></strong></div></a>
+          <a class="trip-card" href="html/trips.html?destination=강릉"><div class="trip-image image-gangneung"></div><div class="trip-card-content"><span class="trip-tag">주말 추천</span><h3>파도 소리가 머무는<br>강릉 바다 여행</h3><p>강릉·속초 · 2박 3일</p><strong>₩249,000 <small>부터</small></strong></div></a>
+          <a class="trip-card" href="html/trips.html?destination=부산"><div class="trip-image image-busan"></div><div class="trip-card-content"><span class="trip-tag">도시 여행</span><h3>낭만이 가득한<br>부산의 밤</h3><p>부산 · 2박 3일</p><strong>₩289,000 <small>부터</small></strong></div></a>
         </div>
       </div>
     </section>
 
     <section class="benefits-section" id="benefits">
       <div class="container">
-        <div class="section-heading centered"><div><p class="eyebrow dark">WHY TRAVELMATE</p><h2>������ �� �������� ����</h2></div></div>
-        <div class="benefits-grid"><article><span class="benefit-icon">��</span><h3>���� �� �ִ� ��ǰ</h3><p>�Ĳ��ϰ� ������ �����ǰ��<br>�Ƚ��ϰ� �����ϼ���.</p></article><article><span class="benefit-icon">��</span><h3>������ ���� ����</h3><p>������� ���� Ȯ�α���<br>�� ������ �����ϰ� �����ϼ���.</p></article><article><span class="benefit-icon">��</span><h3>���� ���� �ȳ�</h3><p>�ñ��� ���� ������<br>ģ���� �ȳ��� �޾ƺ�����.</p></article></div>
+        <div class="section-heading centered"><div><p class="eyebrow dark">WHY TRAVELMATE</p><h2>여행이 더 쉬워지는 이유</h2></div></div>
+        <div class="benefits-grid"><article><span class="benefit-icon">♧</span><h3>믿을 수 있는 상품</h3><p>꼼꼼하게 검토한 여행상품만<br>안심하고 선택하세요.</p></article><article><span class="benefit-icon">♡</span><h3>편리한 예약 관리</h3><p>예약부터 일정 확인까지<br>한 곳에서 간편하게 관리하세요.</p></article><article><span class="benefit-icon">☏</span><h3>여행 전담 안내</h3><p>궁금한 점은 언제든<br>친절한 안내를 받아보세요.</p></article></div>
       </div>
     </section>
 
-    <section class="notice-section" id="notice"><div class="container notice-inner"><div><p class="eyebrow dark">TRAVEL NEWS</p><h2>���� �ҽİ� �ȳ�</h2></div><div class="notice-list"><a href="#notice"><span>���ο� �����ǰ�� ������Ʈ�Ǿ����ϴ�.</span><time>2026. 12. 16</time></a><a href="#notice"><span>���� �� �� Ȯ���� �ּ���.</span><time>2026. 12. 10</time></a><a href="#notice"><span>Ʈ��������Ʈ �̿� �ȳ�</span><time>2026. 12. 01</time></a></div></div></section>
+    <section class="notice-section" id="notice"><div class="container notice-inner"><div><p class="eyebrow dark">TRAVEL NEWS</p><h2>여행 소식과 안내</h2></div><div class="notice-list"><a href="#notice"><span>새로운 여행상품이 업데이트되었습니다.</span><time>2026. 12. 16</time></a><a href="#notice"><span>예약 전 꼭 확인해 주세요.</span><time>2026. 12. 10</time></a><a href="#notice"><span>트래블메이트 이용 안내</span><time>2026. 12. 01</time></a></div></div></section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">?</span>Ʈ����<span class="brand-accent">����Ʈ</span></a><p>����� ���� ������ �Բ� �غ��մϴ�.</p></div><div class="footer-links"><a href="#">�̿���</a><a href="#">��������ó����ħ</a><a href="#">��������</a></div><p class="copyright">�� 2026 Travelmate. All rights reserved.</p></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✈</span>트래블<span class="brand-accent">메이트</span></a><p>당신의 다음 여행을 함께 준비합니다.</p></div><div class="footer-links"><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">고객센터</a></div><p class="copyright">© 2026 Travelmate. All rights reserved.</p></div></footer>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

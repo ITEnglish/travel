@@ -10,13 +10,13 @@ form?.addEventListener('submit', (event) => {
   const people = document.querySelector('#traveler-count')?.value;
 
   if (!destination) {
-    message.textContent = '�������� ���� ������ �ּ���.';
+    message.textContent = '여행지를 먼저 선택해 주세요.';
     document.querySelector('#destination')?.focus();
     return;
   }
 
   const params = new URLSearchParams({ destination, date: date || '', people });
-  message.textContent = `${destination} �����ǰ�� ã�ƺ��� �ֽ��ϴ�.`;
+  message.textContent = `${destination} 여행상품을 찾아보고 있습니다.`;
   window.setTimeout(() => {
     window.location.href = `html/trips.html?${params.toString()}`;
   }, 500);

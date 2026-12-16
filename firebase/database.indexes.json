@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "trips": {
+      ".indexOn": ["status", "destination", "startDate"]
+    },
+    "reservations": {
+      ".indexOn": ["userId", "tripId", "reservationNo", "status", "createdAt"]
+    },
+    "inquiries": {
+      ".indexOn": ["userId", "status", "createdAt"]
+    }
+  }
+}
+

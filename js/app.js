@@ -2,6 +2,7 @@ const form = document.querySelector('#trip-search-form');
 const message = document.querySelector('#search-message');
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
+const scrollTopButton = document.querySelector('.scroll-top-button');
 
 form?.addEventListener('submit', (event) => {
   event.preventDefault();
@@ -29,5 +30,13 @@ menuButton?.addEventListener('click', () => {
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener('click', () => nav?.classList.remove('open'));
+});
+
+window.addEventListener('scroll', () => {
+  scrollTopButton?.classList.toggle('visible', window.scrollY > 40);
+});
+
+scrollTopButton?.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 

@@ -1,0 +1,33 @@
+const form = document.querySelector('#trip-search-form');
+const message = document.querySelector('#search-message');
+const menuButton = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.main-nav');
+
+form?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const destination = document.querySelector('#destination')?.value;
+  const date = document.querySelector('#travel-date')?.value;
+  const people = document.querySelector('#traveler-count')?.value;
+
+  if (!destination) {
+    message.textContent = '�������� ���� ������ �ּ���.';
+    document.querySelector('#destination')?.focus();
+    return;
+  }
+
+  const params = new URLSearchParams({ destination, date: date || '', people });
+  message.textContent = `${destination} �����ǰ�� ã�ƺ��� �ֽ��ϴ�.`;
+  window.setTimeout(() => {
+    window.location.href = `html/trips.html?${params.toString()}`;
+  }, 500);
+});
+
+menuButton?.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+});
+
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', () => nav?.classList.remove('open'));
+});
+

@@ -2,36 +2,56 @@
   "rules": {
     ".read": false,
     ".write": false,
+
+    "users": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.email === 'admin@gmail.com')",
+        ".write": "auth != null && (auth.uid === $uid || auth.token.email === 'admin@gmail.com')",
+        ".validate": "newData.hasChildren(['name', 'email', 'phone', 'role', 'status', 'createdAt']) && (newData.child('role').val() === 'user' || auth.token.email === 'admin@gmail.com')"
+      }
+    },
+
+    "admins": {
+      "$uid": {
+        ".read": "auth != null && auth.token.email === 'admin@gmail.com'",
+        ".write": "auth != null && auth.token.email === 'admin@gmail.com'",
+        ".validate": "newData.hasChildren(['email', 'role', 'status']) && newData.child('role').val() === 'admin'"
+      }
+    },
+
     "trips": {
       ".read": true,
       "$tripId": {
-        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'"
+        ".write": "auth != null && auth.token.email === 'admin@gmail.com'"
       }
     },
-    "users": {
-      "$uid": {
-        ".read": "auth != null && (auth.uid === $uid || root.child('users').child(auth.uid).child('role').val() === 'admin')",
-        ".write": "auth != null && (auth.uid === $uid || root.child('users').child(auth.uid).child('role').val() === 'admin')",
-        ".validate": "newData.hasChildren(['name', 'email', 'phone', 'role', 'status'])"
+
+    "accommodations": {
+      ".read": true,
+      "$accommodationId": {
+        ".write": "auth != null && auth.token.email === 'admin@gmail.com'"
       }
     },
+
     "reservations": {
       "$reservationId": {
-        ".read": "auth != null && (data.child('userId').val() === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'admin')",
-        ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'admin' || (!data.exists() && newData.child('userId').val() === auth.uid))",
+        ".read": "auth != null && (data.child('userId').val() === auth.uid || auth.token.email === 'admin@gmail.com')",
+        ".write": "auth != null && (auth.token.email === 'admin@gmail.com' || (!data.exists() && newData.child('userId').val() === auth.uid))",
         ".validate": "newData.hasChildren(['reservationNo', 'tripId', 'customerName', 'phone', 'status', 'createdAt'])"
       }
     },
+
     "payments": {
       "$paymentId": {
-        ".read": "auth != null && (root.child('reservations').child(data.child('reservationId').val()).child('userId').val() === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'admin')",
-        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'"
+        ".read": "auth != null && auth.token.email === 'admin@gmail.com'",
+        ".write": "auth != null && auth.token.email === 'admin@gmail.com'"
       }
     },
+
     "inquiries": {
       "$inquiryId": {
-        ".read": "auth != null && (data.child('userId').val() === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'admin')",
-        ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'admin' || (!data.exists() && newData.child('userId').val() === auth.uid))"
+        ".read": "auth != null && (data.child('userId').val() === auth.uid || auth.token.email === 'admin@gmail.com')",
+        ".write": "auth != null && (auth.token.email === 'admin@gmail.com' || (!data.exists() && newData.child('userId').val() === auth.uid))"
       }
     }
   }
